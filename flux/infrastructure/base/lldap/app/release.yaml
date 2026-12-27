@@ -31,7 +31,7 @@ spec:
       replicas: 1
     image:
       repository: ghcr.io/lldap/lldap
-      tag: latest-alpine@sha256:a6a8215f8bb286ae9ce6e4f6ef303a543094a954d0091da9a62aee2b391ed023
+      tag: latest-alpine@sha256:078a1704462c531aedd94fa6f2706b11e5541e9a2e889fff9d58a9cf2bc19073
     env:
       TZ: ${TIMEZONE}
       LLDAP_HTTP_URL: https://{{.Release.Name}}-staging.${INTERNAL_DOMAIN}
